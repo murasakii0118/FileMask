@@ -1,0 +1,67 @@
+# Compiled binaries
+*.exe
+*.out
+*.app
+*.dll
+*.so
+*.dylib
+
+# Object files
+*.o
+*.obj
+*.ko
+*.elf
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Libraries
+*.lib
+*.a
+*.la
+*.lo
+
+# Shared objects
+*.dll
+*.so
+*.dylib
+
+# Test files and test output
+test_*.bin
+test_*.txt
+test_all.py
+test_col.cpp
+test_filemask.py
+benchmark*.py
+test_report.txt
+recovery.txt
+
+# Test directories
+test/
+test_temp/
+__pycache__/
+*.pyc
+opt/
+bench_out/
+test_enc/
+test_dec/
+test_dec2/
+
+# IDE files
+.vs/
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Build directories
+build/
+dist/
+out/
