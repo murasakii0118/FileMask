@@ -182,7 +182,16 @@ filemask -i ./docs -a 3 -m 40 -o ./encrypted
 4. **自逆掩码设计** — 多数掩码为自逆操作，加密解密共用同一函数
 5. **时间戳复用** — 文件时间戳既保留元数据，又作为 IV/Nonce 来源
 
-### 👤 作者信息
+### � 贡献指南
+
+欢迎贡献代码！如果你有好的想法或发现了 Bug：
+
+- 🐛 **提交 Issue** — 报告问题或提出新功能建议
+- 🔧 **提交 Pull Request** — 直接贡献代码改进
+
+> 💡 无论是算法优化、新掩码/新加密算法、文档改进，还是 Bug 修复，所有形式的贡献都非常欢迎！
+
+### � 作者信息
 
 - **作者**: murasakii
 - **邮箱**: murasakii@163.com
@@ -358,6 +367,15 @@ Encrypted files use the custom `.fm` format with the following structure:
 4. **Self-inverse Mask Design** — Most masks are self-inverse operations, same function for encryption and decryption
 5. **Timestamp Reuse** — File timestamp both preserves metadata and serves as IV/Nonce source
 
+### 👥 Contributing
+
+Contributions are welcome! If you have ideas or found a bug:
+
+- 🐛 **Open an Issue** — report problems or suggest new features
+- 🔧 **Submit a Pull Request** — contribute code improvements directly
+
+> 💡 Whether it's algorithm optimization, new masks/encryption algorithms, documentation improvements, or bug fixes, all forms of contribution are greatly appreciated!
+
 ### 👤 Author
 
 - **Author**: murasakii
@@ -376,5 +394,7 @@ This project is licensed under the **MIT License** — see the [LICENSE](LICENSE
 **Made with ❤️ by murasakii**
 
 *If you find this project useful, please give it a star! ⭐*
+
+*Issues and Pull Requests are always welcome! 🤝*
 
 </div>

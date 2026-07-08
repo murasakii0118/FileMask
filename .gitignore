@@ -1,67 +1,39 @@
-# Compiled binaries
+# 编译产物
 *.exe
-*.out
-*.app
-*.dll
-*.so
-*.dylib
-
-# Object files
 *.o
 *.obj
-*.ko
-*.elf
-
-# Precompiled Headers
-*.gch
-*.pch
-
-# Libraries
-*.lib
-*.a
-*.la
-*.lo
-
-# Shared objects
 *.dll
 *.so
-*.dylib
 
-# Test files and test output
-test_*.bin
-test_*.txt
-test_all.py
-test_col.cpp
-test_filemask.py
-benchmark*.py
-test_report.txt
-recovery.txt
-
-# Test directories
+# 测试文件和目录
 test/
 test_temp/
-__pycache__/
-*.pyc
 opt/
 bench_out/
-test_enc/
-test_dec/
-test_dec2/
+TEST.bin
+test_*.bin
 
-# IDE files
-.vs/
+# 测试脚本和报告
+test_*.py
+test_*.cpp
+test_report.txt
+extra.md
+introduction.md
+benchmark_*.py
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
 .vscode/
 .idea/
-*.swp
-*.swo
-*~
 
-# OS files
+# 系统文件
+*.log
 .DS_Store
 Thumbs.db
-desktop.ini
 
-# Build directories
-build/
-dist/
-out/
+# 密钥恢复文件
+recovery.txt
